@@ -1,0 +1,24 @@
+<!-- tmeplate enheritance -->
+{% extends 'base.html' %}
+
+{% block title %} Update{% endblock title %}
+
+
+{% block body %}
+    
+<div class="container my-3">
+    <h2>Update your TODO</h2>
+    <form action="/update/{{todo.sno}}" method="POST">
+  <div class="mb-3">
+    <label for="title" class="form-label">TODO</label>
+    <input type="text" class="form-control" name="title" id="title" aria-describedby="emailHelp" value="{{todo.title}}">
+  </div>
+  <div class="mb-3">
+    <label for="desc" class="form-label" >description</label>
+    <input type="text" class="form-control" name="desc" id="desc"  value="{{todo.desc}}">
+  </div>
+  <button type="submit" class="btn btn-primary btn-outline-dark">Update</button>
+</form>
+</div>
+
+{% endblock body %}
