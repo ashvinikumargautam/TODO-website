@@ -50,5 +50,11 @@ def delete(sno):
     db.session.commit()
     return redirect("/") 
 
+# for render deployment
+# gunicorn app : app
+
+
+# this section for local deployments
+
 if __name__ == "__main__":
     app.run(debug = True ,port = 8000)
